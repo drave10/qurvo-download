@@ -2,9 +2,9 @@
 
 Installer for [Qurvo](https://qurvo.online), a Windows app that archives a QuickBooks Desktop company file into a permanent, searchable archive.
 
-**Download:** [QurvoSetup.exe](https://github.com/drave10/qurvo-download/raw/main/QurvoSetup.exe) (version 0.9.0 beta, Windows 10/11, 64-bit, 56 MB)
+**Download:** [QurvoSetup.exe](https://github.com/drave10/qurvo-download/raw/main/QurvoSetup.exe) (version 0.9.1 beta, Windows 10/11, 64-bit, 57 MB)
 
-SHA-256: `586080f3334aad59c40b2a9847a05c14241a2229f39ca6c0bccc552696a43a8d`
+SHA-256: `7633a0049d1689a0b4c45c57abaa2eadd4f47a04937620d410438bc721c34fe8`
 
 Windows may show "Windows protected your PC" because the installer isn't code-signed yet. Click **More info**, then **Run anyway**.
 
